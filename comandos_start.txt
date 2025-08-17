@@ -1,0 +1,9 @@
+javac -cp "lib/oshi.jar;lib/jna.jar;lib/janp.jar;lib/slf4ja.jar;lib/slf4js.jar;." BroadcastHandler.java
+
+javac -cp "lib/oshi.jar;lib/jna.jar;lib/janp.jar;lib/slf4ja.jar;lib/slf4js.jar;." ElectionHandler.java
+
+javac -cp "lib/oshi.jar;lib/jna.jar;lib/janp.jar;lib/slf4ja.jar;lib/slf4js.jar;." BroadcastHandler.java
+
+javac -cp "lib/oshi.jar;lib/jna.jar;lib/janp.jar;lib/slf4ja.jar;lib/slf4js.jar;." Node.java
+
+java -cp "lib/oshi.jar;lib/jna.jar;lib/janp.jar;lib/slf4ja.jar;lib/slf4js.jar;." Node
